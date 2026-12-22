@@ -1,0 +1,6 @@
+{
+  "name": "GhostFox",
+  "description": "Lightweight ephemeral Android browser built on Mozilla GeckoView with per-session profile rotation, auto-wipe storage, and built-in fingerprint spoofing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

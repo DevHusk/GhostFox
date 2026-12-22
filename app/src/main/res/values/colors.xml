@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gf_bg">#FF0F172A</color>
+    <color name="gf_surface">#FF151E2F</color>
+    <color name="gf_surface_elevated">#FF1E293B</color>
+    <color name="gf_border">#FF334155</color>
+    <color name="gf_border_focus">#FF38BDF8</color>
+    <color name="gf_text_primary">#FFF8FAFC</color>
+    <color name="gf_text_secondary">#FF94A3B8</color>
+    <color name="gf_text_hint">#FF64748B</color>
+    <color name="gf_accent_cyan">#FF38BDF8</color>
+    <color name="gf_accent_cyan_pressed">#FF0EA5E9</color>
+    <color name="gf_accent_coral">#FFFF6B4A</color>
+    <color name="gf_accent_coral_pressed">#FFE85636</color>
+    <color name="gf_status_active">#FF22C55E</color>
+    <color name="gf_status_wiping">#FFF59E0B</color>
+    <color name="gf_status_error">#FFEF4444</color>
+</resources>

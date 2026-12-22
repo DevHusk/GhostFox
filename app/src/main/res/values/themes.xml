@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GhostFox" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/gf_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/gf_accent_cyan</item>
+    </style>
+</resources>
